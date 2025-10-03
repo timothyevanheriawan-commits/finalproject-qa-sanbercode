@@ -1,0 +1,15 @@
+{
+"data": [
+{
+"employee": { "firstName": "Admin", "middleName": "Fixture", "lastName": "User" },
+"jobTitle": "Chief Executive Officer",
+"location": "New York Sales Office"
+},
+{
+"employee": { "firstName": "John", "middleName": "Fixture", "lastName": "Doe" },
+"jobTitle": "Software Engineer",
+"location": "HQ - CA"
+}
+],
+"meta": { "total": 2 }
+}
